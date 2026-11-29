@@ -1,7 +1,7 @@
-<p align="center"><img src="assets/header.svg" alt="Stefano Zanolli — firmware developer, embedded security, CRA / RED compliance" width="100%"></p>
+<p align="center"><img src="assets/header.svg" alt="Stefano Zanolli — firmware developer, embedded security" width="100%"></p>
 
 <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=4DA3FF&center=true&vCenter=true&width=520&lines=Firmware+Developer;Embedded+Security;CRA+%2F+RED+Compliance;Reverse+engineering+%26+crypto" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=4DA3FF&center=true&vCenter=true&width=520&lines=Firmware+Developer;Embedded+Security;Reverse+engineering+%26+crypto" alt="Typing SVG" />
 </p>
 
 Hi, i'm passionate about low-level programming (firmware, embedded) and hacking, I enjoy exploring the depths of system internals and security.
@@ -145,40 +145,17 @@ An implementation of the Pretty Good Privacy (PGP) protocol for sending emails s
 </p>  
 <hr>
 
-###  [Python-learning](https://github.com/stek765/Python-learning)  
-A hands-on journey through Python: from prints and data structures to OOP, decorators, error handling, files, and small projects.  
+###  [programming-languages-notes](https://github.com/stek765/programming-languages-notes)  
+C, C++, Rust, x86-64 Assembly and Python, each studied from a book and written down as notes with small programs. One folder per language.  
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python Logo" width="240"/>
+<img src="https://github.com/user-attachments/assets/b404ce45-e485-4583-b89d-a4dea663dbc4" alt="C" height="80"/>&nbsp;&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="C++" height="80"/>&nbsp;&nbsp;
+<img src="https://github.com/user-attachments/assets/09f5b0d1-8f71-4bd1-aa74-dd95e0f52891" alt="Rust" height="80"/>&nbsp;&nbsp;
+<img src="https://github.com/user-attachments/assets/8b054e0c-4a96-4ed8-8834-f7906385aa52" alt="Assembly" height="80"/>&nbsp;&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" height="80"/>
 </p>  
 <hr>
 
-###  [C-learning](https://github.com/stek765/C-learning)  
-A practical journey to learn the C programming language through examples, notes, and structured practice. It covers memory, structs, pointers, function pointers, and even ADTs.  
-<p align="center">
-<img src="https://github.com/user-attachments/assets/b404ce45-e485-4583-b89d-a4dea663dbc4" alt="C logo" width="240"/>
-</p>
+###  [university-courses](https://github.com/stek765/university-courses)  
+Projects and notes from my courses at the University of Verona: cryptography, network security, signals, operating systems, computer architecture, software design.  
 <hr>
-
-
-###  [C-pp-learning](https://github.com/stek765/C-pp-learning)  
-My path to modern C++: syntax, STL, RAII, move semantics, templates, and practical exercises to write safe and expressive code.  
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="C++ Logo" width="213"/>
-</p>  
-<hr>
-
-###  [RUST-learning](https://github.com/stek765/RUST-learning)  
-A comprehensive journey through the Rust programming language, featuring projects and exercises inspired by "The Rust Programming Language" book.  
-<p align="center">
-<img src="https://github.com/user-attachments/assets/09f5b0d1-8f71-4bd1-aa74-dd95e0f52891" alt="Rust Logo" width="360"/>
-</p>  
-<hr>
-
-###  [ASSEMBLY-learning](https://github.com/stek765/ASSEMBLY-learning)  
-A hands-on journey into low-level programming with x86-64 Assembly, exploring system calls, memory management, and the inner workings of modern computers.  
-<p align="center">  
-<img src="https://github.com/user-attachments/assets/8b054e0c-4a96-4ed8-8834-f7906385aa52" alt="Assembly Icon" width="240"/>  
-</p>  
-<hr>
-
-
