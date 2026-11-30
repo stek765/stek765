@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://stek765.github.io/Portfolio-Modern/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46"></a>&nbsp;
   <a href="https://stekblog.pages.dev"><img src="assets/btn-blog.svg" alt="Blog" height="46"></a>&nbsp;
-  <a href="https://github.com/stekblog"><img src="assets/btn-stekblog.svg" alt="stekblog on GitHub" height="46"></a>&nbsp;
   <a href="https://stek765.github.io/Portfolio-Modern/cv.pdf"><img src="assets/btn-cv.svg" alt="CV" height="46"></a>&nbsp;
   <a href="https://www.linkedin.com/in/stefano-zanolli-76616b206/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46"></a>
 </p>
