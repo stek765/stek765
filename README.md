@@ -10,6 +10,6 @@
 
 <br>
 
-<p align="center"><img src="assets/quote-focus.svg" alt="We can only see a short distance ahead, but we can see plenty there that needs to be done. (Alan Turing, 1950)" width="68%"></p>
+<p align="center"><img src="assets/quote-focus.svg" alt="We can only see a short distance ahead, but we can see plenty there that needs to be done. (Alan Turing, 1950)" width="78%"></p>
 
 <p align="center"><img src="assets/walk.svg" alt="Pixel art at night: someone walks along a path holding a lantern that lights only a few steps ahead; on the hills in front, many lit windows" width="100%"></p>
